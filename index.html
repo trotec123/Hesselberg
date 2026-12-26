@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Region Hesselberg – Event-Kalender & Redaktion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --primary: #163C24;
+      --primary-hover: #1e5030;
+      --primary-light: #e8f2ec;
+      --primary-border: #c3dccb;
+      --text: #111827;
+      --text-secondary: #4b5563;
+      --muted: #6b7280;
+      --border: #d9e0e7;
+      --border-light: #e8edf2;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --info: #1e40af;
+      --info-bg: #eff6ff;
+      --info-border: #bfdbfe;
+      --warn: #92400e;
+      --warn-bg: #fef3c7;
+      --radius: 10px;
+      --radius-sm: 7px;
+      --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);
+      --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+    }
+
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 22px 24px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-md);
+    }
+
+    header h1 {
+      margin: 0 0 4px;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    header p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.92rem;
+    }
+
+    .header-status {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+      text-align: right;
+      min-width: 245px;
+    }
+
+    .header-status .kw-line {
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .header-status .date-line {
+      font-size: 0.83rem;
+      opacity: 0.9;
+    }
+
+    .header-status .color-line {
+      font-size: 0.8rem;
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .header-sync-row {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .btn-header-sync {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 3px 9px;
+      font-size: 0.75rem;
+      border-radius: 5px;
+    }
+
+    .btn-header-sync:hover { background: rgba(255, 255, 255, 0.26); }
+
+    .color-dot {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      flex-shrink: 0;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      transition: all 0.15s ease;
+    }
+
+    .tab:hover { border-color: var(--primary); color: var(--primary); }
+    .tab.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+
+    .toolbar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .toolbar-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .btn-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    input[type="text"],
+    input[type="search"],
+    input[type="date"],
+    input[type="number"],
+    select,
+    textarea {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(22, 60, 36, 0.12);
+    }
+
+    input[type="search"] { flex: 1; min-width: 220px; }
+
+    button {
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { background: var(--primary-light); color: var(--primary); border-color: var(--primary-border); }
+    .btn-secondary:hover { background: #dcebe1; }
+    .btn-ghost { background: var(--surface); color: var(--text-secondary); border-color: var(--border); }
+    .btn-ghost:hover { background: var(--surface-alt); color: var(--text); border-color: #cbd5e1; }
+    .btn-ghost.active-toggle { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .btn-danger { background: var(--surface); color: var(--danger); border-color: var(--danger-border); }
+    .btn-danger:hover { background: var(--danger-bg); }
+    .btn-sm { padding: 5px 10px; font-size: 0.8rem; }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel h2 { margin: 0 0 8px; font-size: 1.08rem; font-weight: 700; color: var(--text); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-main { flex: 1; min-width: 0; }
+    .card-title { margin: 4px 0 4px; font-size: 1rem; font-weight: 600; color: var(--text); }
+    .card-actions { display: flex; gap: 6px; flex-wrap: wrap; flex-shrink: 0; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--primary-light);
+      color: var(--primary);
+      margin-right: 5px;
+      margin-bottom: 3px;
+      vertical-align: middle;
+    }
+
+    .badge-party { background: var(--warn-bg); color: var(--warn); }
+    .badge-ok { background: #dcfce7; color: #166534; }
+    .badge-umkreis { background: var(--info-bg); color: var(--info); border: 1px solid var(--info-border); }
+    .badge-warn { background: var(--danger-bg); color: var(--danger); }
+    .badge-neutral { background: #f1f5f9; color: #334155; }
+
+    .form-panel {
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); }
+    .field-full { grid-column: 1 / -1; }
+
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .day-col {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      min-height: 220px;
+      overflow: hidden;
+    }
+
+    .day-col.is-today { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+    .day-col.is-weekend .day-header { background: var(--primary-light); color: var(--primary); }
+
+    .day-header {
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border-light);
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+
+    .day-header span.day-date { font-weight: 500; font-size: 0.78rem; color: var(--muted); }
+    .day-body { padding: 8px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+
+    .cal-event {
+      background: var(--surface-alt);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--primary);
+      border-radius: 6px;
+      padding: 8px;
+      font-size: 0.82rem;
+    }
+
+    .cal-event.is-umkreis { border-left-color: var(--info); background: #f8fbff; }
+    .cal-event-title { font-weight: 600; color: var(--text); margin-bottom: 3px; line-height: 1.3; }
+    .cal-event-meta { font-size: 0.76rem; color: var(--muted); margin-bottom: 6px; }
+    .cal-event-actions { display: flex; gap: 4px; flex-wrap: wrap; }
+    .cal-event-actions button { padding: 2px 6px; font-size: 0.72rem; }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .swatch {
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      text-align: left;
+    }
+
+    .swatch:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+    .swatch.active-swatch { border-color: #111827; box-shadow: 0 0 0 2px #ffffff inset; }
+
+    .flyer-layout {
+      display: grid;
+      grid-template-columns: minmax(320px, 1.15fr) minmax(280px, 0.85fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .canvas-stage {
+      background: #e5e7eb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: sticky;
+      top: 16px;
+    }
+
+    #flyer-canvas {
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: var(--shadow-md);
+      display: block;
+    }
+
+    .picker-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      margin-bottom: 12px;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+
+    .picker-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .picker-item:last-child { border-bottom: none; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .progress-bar-wrap {
+      background: #e2e8f0;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 10px 0 4px;
+    }
+
+    .progress-bar-fill { background: var(--primary); height: 100%; width: 0%; transition: width 0.25s ease; }
+    .gem-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+
+    .gem-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gem-card.checked-gem { background: #f4faf6; border-color: var(--primary-border); }
+    .gem-card.umkreis-gem { border-color: var(--info-border); }
+    .gem-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .gem-check-label { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+    .gem-link { color: var(--primary); text-decoration: none; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
+    .gem-link:hover { text-decoration: underline; }
+    .gem-ortsteile { font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
+    .section-label { font-weight: 700; margin: 18px 0 10px; font-size: 0.92rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.03em; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #111827;
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 500;
+      z-index: 1000;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1100;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 22px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .modal-box h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .modal-box p { margin: 0 0 18px; color: var(--text-secondary); font-size: 0.9rem; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+    .hidden { display: none !important; }
+
+    @media (max-width: 1024px) {
+      .week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flyer-layout { grid-template-columns: 1fr; }
+      .canvas-stage { position: static; }
+    }
+
+    @media (max-width: 640px) {
+      .week-grid { grid-template-columns: 1fr; }
+      .header-status { width: 100%; text-align: left; }
+      .header-status .color-line, .header-sync-row { justify-content: flex-start; }
+      .card { flex-direction: column; }
+    }
+  </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Region Hesselberg – Event-Kalender & Redaktion</h1>
+          <p>26 Mitgliedskommunen + Umkreis (Dinkelsbühl)</p>
+        </div>
+        <div class="header-status" id="header-status">
+        </div>
+      </header>
+      <nav class="tabs" aria-label="Hauptnavigation">
+        <button class="tab active" data-tab="events">Wochenkalender & Events</button>
+        <button class="tab" data-tab="leitfaden">Redaktions-Leitfaden & Flyer</button>
+        <button class="tab" data-tab="kirchweih">Kirchweihtermine</button>
+        <button class="tab" data-tab="gemeinden">26 Gemeinden & Recherche</button>
+      </nav>
+      <!-- TAB 1 -->
+      <section id="tab-events">
+        <div class="toolbar-between">
+          <div class="btn-group">
+            <button class="btn-ghost" onclick="shiftFilterKw(-1)">&lsaquo; Vorherige KW</button>
+            <select id="filter-kw" onchange="renderEvents()" style="min-width:255px;">
+            </select>
+            <button class="btn-ghost" onclick="shiftFilterKw(1)">Nächste KW &rsaquo;</button>
+            <button class="btn-secondary" onclick="filterCurrentKw()">Aktuelle KW</button>
+            <button class="btn-ghost" onclick="clearKwFilter()">Alle KWs</button>
+          </div>
+          <div class="btn-group">
+            <button id="btn-view-cal" class="btn-ghost active-toggle" onclick="setEventView('calendar')">Wochenkalender (Mo–So)</button>
+            <button id="btn-view-list" class="btn-ghost" onclick="setEventView('list')">Listen-Ansicht</button>
+            <button class="btn-primary" onclick="openEventForm()">+ Neues Event</button>
+          </div>
+        </div>
+        <div id="event-form-panel" class="form-panel hidden">
+          <div class="toolbar-between" style="margin-bottom:4px;">
+            <h2 id="event-form-title" style="margin:0;">Neues Event eintragen</h2>
+            <button class="btn-ghost btn-sm" onclick="closeEventForm()">Schließen</button>
+          </div>
+          <input type="hidden" id="ev-edit-id" value="">
+          <div class="form-grid">
+            <div class="field">
+              <label for="ev-title">Event-Name *</label>
+              <input type="text" id="ev-title" placeholder="z. B. Dorffest, Glühweinfete">
+            </div>
+            <div class="field">
+              <label for="ev-place">Ort / Ortsteil *</label>
+              <input type="text" id="ev-place" list="all-places-list" placeholder="z. B. Unterschwaningen" oninput="updatePlaceLiveHint()">
+              <div id="ev-place-hint" class="meta" style="margin-top:2px;font-size:0.78rem;">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ev-start">Startdatum *</label>
+              <input type="date" id="ev-start">
+            </div>
+            <div class="field">
+              <label for="ev-end">Enddatum (optional)</label>
+              <input type="date" id="ev-end">
+            </div>
+            <div class="field">
+              <label for="ev-time">Uhrzeit (optional)</label>
+              <input type="text" id="ev-time" placeholder="z. B. 19:30 Uhr">
+            </div>
+            <div class="field">
+              <label for="ev-type">Kategorie</label>
+              <select id="ev-type">
+                <option value="Fest / Markt">Fest / Markt</option>
+                <option value="Party / Treffen">Party / Treffen</option>
+                <option value="Kultur / Musik">Kultur / Musik</option>
+                <option value="Verein / Sonstiges">Verein / Sonstiges</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ev-note">Kurznotiz / Veranstalter (optional)</label>
+              <input type="text" id="ev-note" placeholder="z. B. ELJ Unterschwaningen">
+            </div>
+            <div class="field">
+              <label for="ev-url">Quell-URL (optional)</label>
+              <input type="text" id="ev-url" placeholder="https://...">
+            </div>
+          </div>
+          <div class="toolbar" style="margin-top:14px;margin-bottom:0;">
+            <button class="btn-primary" onclick="saveEventForm()">Speichern</button>
+            <button class="btn-ghost" onclick="closeEventForm()">Abbrechen</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input type="search" id="search-events" placeholder="Suche nach Titel, Ort, Gemeinde, Datum oder Notiz..." oninput="onEventFilterChange()">
+          <select id="filter-type" onchange="onEventFilterChange()">
+            <option value="">Alle Kategorien</option>
+            <option value="Fest / Markt">Fest / Markt</option>
+            <option value="Party / Treffen">Party / Treffen</option>
+            <option value="Kultur / Musik">Kultur / Musik</option>
+            <option value="Verein / Sonstiges">Verein / Sonstiges</option>
+          </select>
+          <select id="filter-area" onchange="onEventFilterChange()">
+            <option value="">Alle Gebi
