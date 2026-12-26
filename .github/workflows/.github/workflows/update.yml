@@ -1,0 +1,40 @@
+name: Region Hesselberg Events aktualisieren
+
+on:
+  schedule:
+    # Läuft jeden Tag automatisch um 04:00 UTC (05:00 Uhr MEZ / 06:00 Uhr MESZ)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-events
+  cancel-in-progress: false
+
+jobs:
+  update-events:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Abhängigkeiten installieren
+        run: pip install requests beautifulsoup4
+
+      - name: Gemeindewebseiten auslesen (events.json erzeugen)
+        run: python termine-hesselberg.py
+
+      - name: Aktualisierte events.json speichern
+        run: |
+          git config user.name "Hesselberg-Bot"
+          git config user.email "bot@region-hesselberg.local"
+          git add events.json
+          git diff --staged --quiet || git commit -m "Auto-Update: Gemeinde-Termine aktualisiert"
+          git push
