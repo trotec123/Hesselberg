@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T10:59:18.498115+00:00",
+  "updatedAt": "2026-12-28T12:51:21.018649+00:00",
   "window": {
-    "from": "2026-12-20",
-    "to": "2027-01-31"
+    "from": "2026-12-21",
+    "to": "2027-02-01"
   },
   "sourcesChecked": 25,
   "skippedYearly": [
@@ -23,17 +23,6 @@
       "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
     },
     {
-      "id": 131559115876325,
-      "title": "11. Krippenweg, Heimatverein und Stadt",
-      "place": "Wolframs-Eschenbach",
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-27",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
-    },
-    {
       "id": 49151441586433,
       "title": "Veranstaltungen Dürrwangen Öffentliches Waldweihnacht 17:00 , 18:02",
       "place": "Dürrwangen",
@@ -45,17 +34,6 @@
       "sourceUrl": "https://www.heimat-info.de/gemeinden/duerrwangen"
     },
     {
-      "id": 185012460274263,
-      "title": "SG Edelweiß; Weihnachtsfeier mit Königsessen",
-      "place": "Burgoberbach",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "time": "19:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://api.cross-7.de/public/calendar/1619/events/ics"
-    },
-    {
       "id": 216046333033843,
       "title": "VfL Ehingen e. V. Vereine Weißwurstfrühschoppen 10:00 , 10:04",
       "place": "Ehingen",
@@ -65,28 +43,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.heimat-info.de/gemeinden/ehingen-mittelfranken"
-    },
-    {
-      "id": 206896227242114,
-      "title": "Adventsfeier Veranstalter: Landeskirchliche Gemeinschaft Weidenbach",
-      "place": "Weidenbach",
-      "startDate": "2026-12-20",
-      "endDate": "",
-      "time": "14:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/dieser-monat"
-    },
-    {
-      "id": 179405451118385,
-      "title": "Waldweihnacht Veranstaltungsort: Triesdorfer Park Veranstalter: Evang.-Luth. Kirchengemeinde Weidenbach",
-      "place": "Weidenbach",
-      "startDate": "2026-12-20",
-      "endDate": "",
-      "time": "17:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/dieser-monat"
     },
     {
       "id": 29422989883285,
@@ -166,72 +122,6 @@
       "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
     },
     {
-      "id": 181591482230479,
-      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "15:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 86100058217317,
-      "title": "Rauhnächte in Dinkelsbühl - Silvesterkonzert mit dem Nördlinger Bachtrompeten",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 278172911204674,
-      "title": "Stiftsbasilikakonzert - „Der Stern von Bethlehem“",
-      "place": "Herrieden",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 132018600150767,
-      "title": "Weihnachten und Silvester in der LKG",
-      "place": "Bechhofen",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "18:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.markt-bechhofen.de/freizeit-gaeste/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 277389282352051,
-      "title": "Feuerwerksvorschießen, Pyrotechnik Franz Rathgeber am Schießweiher",
-      "place": "Wolframs-Eschenbach",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "18:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
-    },
-    {
-      "id": 158142121461717,
-      "title": "\"Mensch-ärgere-dich-nicht\" Turnier der FFW Veitsweiler",
-      "place": "Weiltingen",
-      "startDate": "2026-12-27",
-      "endDate": "",
-      "time": "19:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
       "id": 152539602034172,
       "title": "Krieger- und Reservistenkameradschaft Gerolfingen Vereine Preisschafkopfen Krk Gerolfingen Am Dienstag den 29.12. findet unser Preisschafkop",
       "place": "Gerolfingen",
@@ -251,7 +141,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 6569927913934,
@@ -262,7 +152,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 52130229975323,
@@ -273,7 +163,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 264025842081955,
@@ -284,7 +174,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 200597616753403,
@@ -306,7 +196,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 66822122444975,
@@ -317,7 +207,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 214173510709136,
@@ -328,7 +218,7 @@
       "time": "16:15 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 243389040927153,
@@ -350,7 +240,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 39952377304608,
@@ -405,7 +295,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 179491619643005,
@@ -416,7 +306,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 65621258219643,
@@ -438,7 +328,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 41447781234532,
@@ -482,7 +372,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 73530502142770,
@@ -504,7 +394,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 61004137462920,
@@ -515,7 +405,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 44284965265545,
@@ -526,7 +416,7 @@
       "time": "21:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 12358018468958,
@@ -548,7 +438,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 277885362439174,
@@ -570,13 +460,46 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 268544631480479,
       "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
       "place": "Dinkelsbühl",
       "startDate": "2027-01-03",
+      "endDate": "",
+      "time": "15:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 227460751647922,
+      "title": "LYRIK IST NICHT SCHYRIK: Rainer Maria Rilke",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-03",
+      "endDate": "",
+      "time": "17:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 9140911070834,
+      "title": "Ping-Pong mit Parkinson",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-04",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 130608625044037,
+      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-04",
       "endDate": "",
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
@@ -746,7 +669,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "Herrieden, Aula der Grund- und Mittelschule (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-20&wann_bis=2027-01-31&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-21&wann_bis=2027-02-01&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -868,7 +791,7 @@
       "time": "09:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 48475330671850,
@@ -1132,7 +1055,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 249517078722228,
@@ -1231,7 +1154,7 @@
       "time": "19:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 156893097734259,
@@ -1297,7 +1220,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 278211607169968,
@@ -1443,6 +1366,17 @@
       "sourceUrl": "https://api.cross-7.de/public/calendar/1619/events/ics"
     },
     {
+      "id": 257749225055302,
+      "title": "Schaschlikessen in Neuses Gasthaus Zum Hirschen, Neuses",
+      "place": "Merkendorf",
+      "startDate": "2027-01-28",
+      "endDate": "",
+      "time": "12:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
+    },
+    {
       "id": 92050983015696,
       "title": "Begegnungs-Café Veranstalter: Landeskirchliche Gemeinschaft Weidenbach",
       "place": "Weidenbach",
@@ -1473,7 +1407,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 52254275228787,
