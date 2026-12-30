@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T12:02:51.771178+00:00",
+  "updatedAt": "2026-12-30T11:37:44.416766+00:00",
   "window": {
-    "from": "2026-12-22",
-    "to": "2027-02-02"
+    "from": "2026-12-23",
+    "to": "2027-02-03"
   },
   "sourcesChecked": 25,
   "skippedYearly": [
@@ -21,17 +21,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
-    },
-    {
-      "id": 216046333033843,
-      "title": "VfL Ehingen e. V. Vereine Weißwurstfrühschoppen 10:00 , 10:04",
-      "place": "Ehingen",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-27",
-      "time": "",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/ehingen-mittelfranken"
     },
     {
       "id": 113229479322399,
@@ -111,50 +100,6 @@
       "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
     },
     {
-      "id": 189546742962597,
-      "title": "Königsproklamation Die Spannung steigt! Zur Königsproklamation am laden wir alle Mitglieder, Freunde und Gäste herzlich ein. Feiert mit uns ",
-      "place": "Unterschwaningen",
-      "startDate": "2026-12-28",
-      "endDate": "2027-01-06",
-      "time": "19:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/unterschwaningen"
-    },
-    {
-      "id": 52130229975323,
-      "title": "Dinkelsbühl von oben - Turm vom Münster St. Georg geöffnet",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-29",
-      "endDate": "",
-      "time": "14:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 264025842081955,
-      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-29",
-      "endDate": "",
-      "time": "15:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 200597616753403,
-      "title": "Altstadtglühn im Café Zehnt, Bürgerforum Merkendorf",
-      "place": "Merkendorf",
-      "startDate": "2026-12-29",
-      "endDate": "",
-      "time": "18:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
-    },
-    {
       "id": 226525281065479,
       "title": "Dinkelsbühl von oben - Turm vom Münster St. Georg geöffnet",
       "place": "Dinkelsbühl",
@@ -174,7 +119,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 214173510709136,
@@ -185,7 +130,7 @@
       "time": "16:15 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 243389040927153,
@@ -207,7 +152,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 39952377304608,
@@ -230,6 +175,17 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.dombuehl.de/unsere-gemeinde/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
+      "id": 25564878650011,
+      "title": "Königsproklamation Die Spannung steigt! Zur Königsproklamation am laden wir alle Mitglieder, Freunde und Gäste herzlich ein. Feiert mit uns ",
+      "place": "Unterschwaningen",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "time": "19:30 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.heimat-info.de/gemeinden/unterschwaningen"
     },
     {
       "id": 281128768510690,
@@ -273,7 +229,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 65621258219643,
@@ -295,7 +251,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 41447781234532,
@@ -339,7 +295,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 73530502142770,
@@ -361,7 +317,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 61004137462920,
@@ -372,7 +328,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 44284965265545,
@@ -383,7 +339,7 @@
       "time": "21:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 12358018468958,
@@ -405,7 +361,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 277885362439174,
@@ -438,7 +394,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 227460751647922,
@@ -449,7 +405,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 9140911070834,
@@ -460,7 +416,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 130608625044037,
@@ -493,7 +449,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 163437808469148,
@@ -537,7 +493,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 181695610632030,
@@ -581,7 +537,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 213488597329102,
@@ -626,6 +582,17 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.markt-bechhofen.de/freizeit-gaeste/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
+      "id": 90717939722011,
+      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-06",
+      "endDate": "",
+      "time": "15:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
     },
     {
       "id": 274793896770581,
@@ -680,7 +647,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "Herrieden, Aula der Grund- und Mittelschule (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-22&wann_bis=2027-02-02&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-23&wann_bis=2027-02-03&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -1465,6 +1432,17 @@
       "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
     },
     {
+      "id": 236524296229289,
+      "title": "Feierwehrfasching Bürgerzentrum, Am Sportplatz 2",
+      "place": "Merkendorf",
+      "startDate": "2027-01-30",
+      "endDate": "",
+      "time": "19:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
+    },
+    {
       "id": 277371369691124,
       "title": "Konzert mit der Kapelle K plus Vorband Duo D",
       "place": "Herrieden",
@@ -1529,6 +1507,17 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://api.cross-7.de/public/calendar/1619/events/ics"
+    },
+    {
+      "id": 6068043313744,
+      "title": "Seniorenfaschings-Tanz mit Liveband",
+      "place": "Herrieden",
+      "startDate": "2027-02-03",
+      "endDate": "",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     }
   ]
 }
