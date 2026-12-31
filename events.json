@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T11:37:44.416766+00:00",
+  "updatedAt": "2026-12-31T11:59:00.993112+00:00",
   "window": {
-    "from": "2026-12-23",
-    "to": "2027-02-03"
+    "from": "2026-12-24",
+    "to": "2027-02-04"
   },
   "sourcesChecked": 25,
   "skippedYearly": [
@@ -21,39 +21,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
-    },
-    {
-      "id": 113229479322399,
-      "title": "Gewerbeinfos für Ehingen Gewerbe Gasthaus Schweizer, Beyerberg: Schafkopfrennen 19:30 , 10:04",
-      "place": "Ehingen",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-28",
-      "time": "",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/ehingen-mittelfranken"
-    },
-    {
-      "id": 23743304794833,
-      "title": "ELJ Unterschwaningen Jugend Glühweinfete 19:30 , 10:04",
-      "place": "Unterschwaningen",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-28",
-      "time": "",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/unterschwaningen"
-    },
-    {
-      "id": 94207959685865,
-      "title": "Krieger- und Reservistenkameradschaft Gerolfingen Vereine Preisschafkopfen Am Dienstag den 29.12. findet unser Preisschafkopfen statt!! Dies",
-      "place": "Gerolfingen",
-      "startDate": "2026-12-23",
-      "endDate": "",
-      "time": "19:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
     },
     {
       "id": 165991082621541,
@@ -100,61 +67,6 @@
       "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
     },
     {
-      "id": 226525281065479,
-      "title": "Dinkelsbühl von oben - Turm vom Münster St. Georg geöffnet",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "14:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 66822122444975,
-      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "15:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 214173510709136,
-      "title": "APLounge - Kampfsport und Selbstverteidigung",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "16:15 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 243389040927153,
-      "title": "SV Großohrenbronn - Wintergrillen - Schafkopfrennen Sportheim",
-      "place": "Dentlein am Forst",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dentlein.de/Events-in-Dentlein-a-Forst.html"
-    },
-    {
-      "id": 265650431153167,
-      "title": "Rauhnächte in Dinkelsbühl - Schauriges Dinkelsbühl - Historische Geisterführung bei Nacht",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "19:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
       "id": 39952377304608,
       "title": "Stadthalle schmücken Veranstaltungsort: Stadthalle Ornbau",
       "place": "Ornbau",
@@ -163,18 +75,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
-    },
-    {
-      "id": 155380979628709,
-      "title": "Schafkopfturnier",
-      "place": "Dombühl",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "19:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dombuehl.de/unsere-gemeinde/veranstaltungskalender/seite-1/suche-none"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/dieser-monat"
     },
     {
       "id": 25564878650011,
@@ -218,7 +119,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 179491619643005,
@@ -229,7 +130,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 65621258219643,
@@ -251,7 +152,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 41447781234532,
@@ -317,7 +218,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 61004137462920,
@@ -328,7 +229,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 44284965265545,
@@ -339,7 +240,7 @@
       "time": "21:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 12358018468958,
@@ -383,7 +284,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 268544631480479,
@@ -394,7 +295,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 227460751647922,
@@ -405,7 +306,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 9140911070834,
@@ -427,7 +328,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 210961274429227,
@@ -449,7 +350,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 163437808469148,
@@ -493,7 +394,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 181695610632030,
@@ -559,7 +460,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 223337108334496,
@@ -592,7 +493,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 274793896770581,
@@ -628,6 +529,28 @@
       "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
     },
     {
+      "id": 268925344411573,
+      "title": "Heiße Küche im AWO Café - Rolf kocht",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "time": "11:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 216286934894484,
+      "title": "APLounge - Neujahrsrituale: verabschieden, planen, vornehmen",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "time": "15:30 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
       "id": 137253476691926,
       "title": "Anglerfreunde Erlmühle Schlachtschüssel Fischerheim",
       "place": "Dentlein am Forst",
@@ -647,7 +570,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "Herrieden, Aula der Grund- und Mittelschule (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-23&wann_bis=2027-02-03&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-24&wann_bis=2027-02-04&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -684,6 +607,17 @@
       "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
     },
     {
+      "id": 124929367734671,
+      "title": "Kino im Museum - Alte Liebe",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "time": "19:30 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
       "id": 109066644988614,
       "title": "Preisschafkopfen FFW Veitsweiler",
       "place": "Weiltingen",
@@ -693,6 +627,28 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
+      "id": 173285748809988,
+      "title": "26 Jahre Jazzkeller",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 67473478633045,
+      "title": "Comedyflash - in der Meiser Congress Plaza",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
     },
     {
       "id": 36968217981908,
@@ -1498,6 +1454,17 @@
       "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
+      "id": 139596148705743,
+      "title": "Jubiläums-Faschingsumzug, K.G. Minnesänger vom Steingrubenweg durch die Altstadt",
+      "place": "Wolframs-Eschenbach",
+      "startDate": "2027-01-31",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
+    },
+    {
       "id": 250599743164945,
       "title": "Gsunga wird - Evang. Kirchengemeinden Sommersdorf mit Burgoberbach und Thann",
       "place": "Burgoberbach",
@@ -1513,6 +1480,29 @@
       "title": "Seniorenfaschings-Tanz mit Liveband",
       "place": "Herrieden",
       "startDate": "2027-02-03",
+      "endDate": "",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 251239618268140,
+      "title": "Weiberfasching Großenried",
+      "place": "Bechhofen",
+      "startDate": "2027-02-04",
+      "endDate": "",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "Bechhofen, Großenried (via A6-Altmühl)",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-24&wann_bis=2027-02-04&selsort1=0&senden=anzeigen",
+      "sourceLabel": "A6-Altmühl"
+    },
+    {
+      "id": 18422594322878,
+      "title": "Altweiber-Fasching",
+      "place": "Herrieden",
+      "startDate": "2027-02-04",
       "endDate": "",
       "time": "",
       "type": "Fest / Markt",
