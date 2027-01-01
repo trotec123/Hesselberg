@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-31T11:59:00.993112+00:00",
+  "updatedAt": "2027-01-01T12:14:33.427516+00:00",
   "window": {
-    "from": "2026-12-24",
-    "to": "2027-02-04"
+    "from": "2026-12-25",
+    "to": "2027-02-05"
   },
-  "sourcesChecked": 25,
-  "skippedYearly": [
-    "Arberg",
-    "Langfurth",
-    "Wilburgstetten"
-  ],
+  "sourcesChecked": 28,
+  "skippedYearly": [],
   "events": [
     {
       "id": 244961300904632,
@@ -23,61 +19,6 @@
       "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
     },
     {
-      "id": 165991082621541,
-      "title": "Familiengottestdienst zu Heiligabend Veranstalter: Evang.-Luth. Kirchengemeinde Weidenbach",
-      "place": "Weidenbach",
-      "startDate": "2026-12-24",
-      "endDate": "",
-      "time": "15:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/dieser-monat"
-    },
-    {
-      "id": 246600159246463,
-      "title": "Rauhnächte in Dinkelsbühl von 25.Dezember - 06.Januar",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-25",
-      "endDate": "2027-01-06",
-      "time": "",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 9046286321308,
-      "title": "Dorfgemeinschaft Markt Aufkirchen e.V. Vereine Eberhofer-Filmabend im Dorfgemeinschaftshaus Lasst uns gemeinsam den Eberhofer Film \"Steckerl",
-      "place": "Gerolfingen",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-29",
-      "time": "",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
-    },
-    {
-      "id": 152539602034172,
-      "title": "Krieger- und Reservistenkameradschaft Gerolfingen Vereine Preisschafkopfen Krk Gerolfingen Am Dienstag den 29.12. findet unser Preisschafkop",
-      "place": "Gerolfingen",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-29",
-      "time": "19:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
-    },
-    {
-      "id": 39952377304608,
-      "title": "Stadthalle schmücken Veranstaltungsort: Stadthalle Ornbau",
-      "place": "Ornbau",
-      "startDate": "2026-12-30",
-      "endDate": "",
-      "time": "19:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/dieser-monat"
-    },
-    {
       "id": 25564878650011,
       "title": "Königsproklamation Die Spannung steigt! Zur Königsproklamation am laden wir alle Mitglieder, Freunde und Gäste herzlich ein. Feiert mit uns ",
       "place": "Unterschwaningen",
@@ -87,94 +28,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.heimat-info.de/gemeinden/unterschwaningen"
-    },
-    {
-      "id": 281128768510690,
-      "title": "Wenzeslauf - Kirchengemeinde Wieseth Wenzelslauf",
-      "place": "Wieseth",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "09:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.wieseth.de/Veranstaltungen-in-Wieseth.html"
-    },
-    {
-      "id": 230667973524175,
-      "title": "Silvesterkonzert, Seniorenbeirat mit Musikverein SeniorenWohnen",
-      "place": "Wolframs-Eschenbach",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "10:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
-    },
-    {
-      "id": 82922615194965,
-      "title": "Rauhnächte in Dinkelsbühl - Zwischen den Jahren – ein Spaziergang für Groß und Klein",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "14:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 179491619643005,
-      "title": "DIE AFFÄRE RUE DE LOURCINE",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 65621258219643,
-      "title": "SV Dentlein - Silversterparty Sportheim",
-      "place": "Dentlein am Forst",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "18:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dentlein.de/Events-in-Dentlein-a-Forst.html"
-    },
-    {
-      "id": 276064388556419,
-      "title": "Silvester mit eleganten Gala-Buffet und DJ Martines",
-      "place": "Dinkelsbühl",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "19:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 41447781234532,
-      "title": "Weihnachten und Silvester in der LKG",
-      "place": "Bechhofen",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "19:30 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.markt-bechhofen.de/freizeit-gaeste/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 27490493289158,
-      "title": "Klang und Worte vor der Kirche - Kirchengemeinde Wieseth Kirche Wieseth - Klang und Worte",
-      "place": "Wieseth",
-      "startDate": "2026-12-31",
-      "endDate": "",
-      "time": "23:40 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.wieseth.de/Veranstaltungen-in-Wieseth.html"
     },
     {
       "id": 120573447606147,
@@ -196,7 +49,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 73530502142770,
@@ -218,7 +71,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 61004137462920,
@@ -229,7 +82,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 44284965265545,
@@ -262,7 +115,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 277885362439174,
@@ -284,7 +137,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 268544631480479,
@@ -295,7 +148,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 227460751647922,
@@ -306,7 +159,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 9140911070834,
@@ -317,7 +170,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 130608625044037,
@@ -328,7 +181,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 210961274429227,
@@ -416,7 +269,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 232937977757158,
@@ -438,7 +291,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 213488597329102,
@@ -452,6 +305,17 @@
       "sourceUrl": "https://www.heimat-info.de/gemeinden/aurach/veranstaltungen"
     },
     {
+      "id": 197380051529453,
+      "title": "Rauhnächte in Dinkelsbühl von 25.Dezember - 06.Januar",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-06",
+      "endDate": "2027-12-25",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
       "id": 145815886820927,
       "title": "Statio an der ehemaligen Dreikönigskapelle - Dreikönigsprozession",
       "place": "Dinkelsbühl",
@@ -460,7 +324,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 223337108334496,
@@ -483,17 +347,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.markt-bechhofen.de/freizeit-gaeste/veranstaltungskalender/seite-1/suche-none"
-    },
-    {
-      "id": 90717939722011,
-      "title": "Rauhnächte in Dinkelsbühl - Führung Rauhnächte in Dinkelsbühl",
-      "place": "Dinkelsbühl",
-      "startDate": "2027-01-06",
-      "endDate": "",
-      "time": "15:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 274793896770581,
@@ -526,7 +379,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 268925344411573,
@@ -537,7 +390,7 @@
       "time": "11:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 216286934894484,
@@ -548,7 +401,7 @@
       "time": "15:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 137253476691926,
@@ -570,7 +423,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "Herrieden, Aula der Grund- und Mittelschule (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-24&wann_bis=2027-02-04&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-25&wann_bis=2027-02-05&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -615,7 +468,7 @@
       "time": "19:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 109066644988614,
@@ -670,7 +523,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 174530577557514,
@@ -681,7 +534,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 69031373981092,
@@ -747,7 +600,7 @@
       "time": "09:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 81889862122537,
@@ -761,6 +614,39 @@
       "sourceUrl": "https://www.dentlein.de/Events-in-Dentlein-a-Forst.html"
     },
     {
+      "id": 190966633504247,
+      "title": "Dinkelsbühl von oben - Turm vom Münster St. Georg geöffnet",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 67353323782310,
+      "title": "Mit dem Torwächter unterwegs – eine Zeitreise ins Mittelalter",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "time": "15:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 78154949274912,
+      "title": "DGG Themenspaziergang - Unsere Altstadt entdecken für Kids (und ihre Eltern)",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "time": "17:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
       "id": 18620700988809,
       "title": "Minnesängerball, Jubiläum \"55 Jahre\", K.G. Minnesänger DJK-Sporthalle",
       "place": "Wolframs-Eschenbach",
@@ -772,6 +658,17 @@
       "sourceUrl": "https://www.wolframs-eschenbach.de/Kultur-Tourismus-Geschichte/Veranstaltungen.html"
     },
     {
+      "id": 259859028924733,
+      "title": "DANN HABEN SIE EBEN EINE ANDERE WELTANSCHAUUNG",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "time": "19:30 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
       "id": 225636690263218,
       "title": "1. Faschingsball 2027 Sportverein Ornbau Veranstaltungsort: Stadthalle Ornbau Veranstalter: Sportverein Ornbau",
       "place": "Ornbau",
@@ -780,7 +677,7 @@
       "time": "19:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 249851791601932,
@@ -813,7 +710,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 71496803887127,
@@ -857,7 +754,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 199784640684105,
@@ -890,7 +787,7 @@
       "time": "17:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 21516342708386,
@@ -1022,7 +919,7 @@
       "time": "20:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 237856095155489,
@@ -1121,7 +1018,7 @@
       "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 85390564253040,
@@ -1198,7 +1095,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 23091945834863,
@@ -1220,7 +1117,7 @@
       "time": "20:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 31565283685343,
@@ -1275,7 +1172,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 175505793990306,
@@ -1319,7 +1216,7 @@
       "time": "14:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 129548129813796,
@@ -1385,7 +1282,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     },
     {
       "id": 236524296229289,
@@ -1407,7 +1304,7 @@
       "time": "19:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
     },
     {
       "id": 162480579702991,
@@ -1440,7 +1337,7 @@
       "time": "20:30 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen/naechster-monat"
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
       "id": 195240197340831,
@@ -1495,7 +1392,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "Bechhofen, Großenried (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-24&wann_bis=2027-02-04&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-25&wann_bis=2027-02-05&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -1505,6 +1402,61 @@
       "startDate": "2027-02-04",
       "endDate": "",
       "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 166240489266504,
+      "title": "Wir feiern Fasching gemeinsam in Ornbau Veranstalter: VdK Weidenbach/Ornbau",
+      "place": "Weidenbach",
+      "startDate": "2027-02-04",
+      "endDate": "",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 71026815324149,
+      "title": "Seniorenfasching Veranstaltungsort: Schützenhaus Ornbau",
+      "place": "Ornbau",
+      "startDate": "2027-02-04",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 185899614199429,
+      "title": "Weiberfasching Veranstaltungsort: Oxxn",
+      "place": "Ornbau",
+      "startDate": "2027-02-04",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 163406304068872,
+      "title": "Gemeindefreizeit Veranstalter: Landeskirchliche Gemeinschaft Weidenbach",
+      "place": "Weidenbach",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-08",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 74635880213950,
+      "title": "Faschingsparty mit DJ Bifi",
+      "place": "Herrieden",
+      "startDate": "2027-02-05",
+      "endDate": "",
+      "time": "19:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
