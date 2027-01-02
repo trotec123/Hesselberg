@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T12:14:33.427516+00:00",
+  "updatedAt": "2027-01-02T11:08:32.887394+00:00",
   "window": {
-    "from": "2026-12-25",
-    "to": "2027-02-05"
+    "from": "2026-12-26",
+    "to": "2027-02-06"
   },
   "sourcesChecked": 28,
   "skippedYearly": [],
@@ -17,6 +17,28 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.merkendorf.de/Tourismus-Freizeit/Veranstaltungen-Highlights.html"
+    },
+    {
+      "id": 215460129965724,
+      "title": "Sportclub Aufkirchen Vereine Schlachtschüssel Der Sportclub Aufkirchen lädt seine Mitglieder und Freunde herzlich ein zur traditionellen Sch",
+      "place": "Gerolfingen",
+      "startDate": "2026-12-13",
+      "endDate": "2027-01-09",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.heimat-info.de/gemeinden/gerolfingen"
+    },
+    {
+      "id": 208745036462966,
+      "title": "FFW Röckingen Vereine Probealarm Probealarm 11:00 - bis 11:10 , 09:53",
+      "place": "Röckingen",
+      "startDate": "2026-12-14",
+      "endDate": "2027-01-09",
+      "time": "",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.heimat-info.de/gemeinden/roeckingen"
     },
     {
       "id": 25564878650011,
@@ -39,17 +61,6 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://api.cross-7.de/public/calendar/1619/events/ics"
-    },
-    {
-      "id": 110247580051632,
-      "title": "Rauhnächte in Dinkelsbühl - Fackelwanderung um die Dinkelsbühler Altstadt",
-      "place": "Dinkelsbühl",
-      "startDate": "2027-01-01",
-      "endDate": "",
-      "time": "17:00 Uhr",
-      "type": "Fest / Markt",
-      "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 73530502142770,
@@ -93,7 +104,7 @@
       "time": "21:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 12358018468958,
@@ -115,7 +126,7 @@
       "time": "10:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 277885362439174,
@@ -137,7 +148,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-1/suche-none"
     },
     {
       "id": 268544631480479,
@@ -170,7 +181,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 130608625044037,
@@ -181,7 +192,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-2/suche-none"
     },
     {
       "id": 210961274429227,
@@ -203,7 +214,7 @@
       "time": "15:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 163437808469148,
@@ -247,7 +258,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 181695610632030,
@@ -291,7 +302,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-4/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-3/suche-none"
     },
     {
       "id": 213488597329102,
@@ -423,7 +434,7 @@
       "time": "18:00 Uhr",
       "type": "Fest / Markt",
       "note": "Herrieden, Aula der Grund- und Mittelschule (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-25&wann_bis=2027-02-05&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-26&wann_bis=2027-02-06&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -490,7 +501,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 67473478633045,
@@ -501,7 +512,7 @@
       "time": "20:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 36968217981908,
@@ -622,7 +633,7 @@
       "time": "14:00 Uhr",
       "type": "Fest / Markt",
       "note": "",
-      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
     },
     {
       "id": 67353323782310,
@@ -680,6 +691,17 @@
       "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
     },
     {
+      "id": 77285235375185,
+      "title": "Ü30 Platin Party – Die exklusivste Party für alle um & über 30",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
       "id": 249851791601932,
       "title": "Jugendturnier in der Kalthalle, TV 1912 Markt Weiltingen",
       "place": "Weiltingen",
@@ -689,6 +711,17 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
+      "id": 181380802514401,
+      "title": "Dinkelsbühl von oben - Turm vom Münster St. Georg geöffnet",
+      "place": "Dinkelsbühl",
+      "startDate": "2027-01-10",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.dinkelsbuehl.de/deutsch/alle/kultur-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
     },
     {
       "id": 218868326480110,
@@ -1392,7 +1425,7 @@
       "time": "",
       "type": "Fest / Markt",
       "note": "Bechhofen, Großenried (via A6-Altmühl)",
-      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-25&wann_bis=2027-02-05&selsort1=0&senden=anzeigen",
+      "sourceUrl": "https://www.altmuehlland-a6.de/Aktuelles/Veranstaltungskalender.html?lang=1&sel=&sid=&wann_von=2026-12-26&wann_bis=2027-02-06&selsort1=0&senden=anzeigen",
       "sourceLabel": "A6-Altmühl"
     },
     {
@@ -1460,6 +1493,116 @@
       "type": "Fest / Markt",
       "note": "",
       "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 187366908273476,
+      "title": "Altpapier- und Altkleidersammelstelle geöffnet",
+      "place": "Herrieden",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "09:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 202780318836908,
+      "title": "Schützenzwerge der SG Edelweiß Burgoberbach",
+      "place": "Burgoberbach",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "time": "10:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://api.cross-7.de/public/calendar/1619/events/ics"
+    },
+    {
+      "id": 194987975962203,
+      "title": "Faschingsschlachtschüssel FFW Ornbau (mit Vorbestellung)",
+      "place": "Ornbau",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "12:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.ornbau.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 277049881588322,
+      "title": "Kinderfasching Veranstaltungsort: Bürgersaal Veranstalter: Obst- und Gartenbauverein Weidenbach und Elternbeirat Kindergarten",
+      "place": "Weidenbach",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "14:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
+    },
+    {
+      "id": 237245280434352,
+      "title": "Faschingsball",
+      "place": "Burk",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "19:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.gemeinde-burk.de/kultur-freizeit/veranstaltungen/seite-1/suche-none"
+    },
+    {
+      "id": 106361261347140,
+      "title": "Faschingsball des Schützenvereins Leibelbach-Heuberg e.V.",
+      "place": "Herrieden",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "19:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-5/suche-none"
+    },
+    {
+      "id": 203530595641832,
+      "title": "Schafkopfturnier Blaskapelle Frankenhofen",
+      "place": "Weiltingen",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "19:30 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.weiltingen.de/tourismus-kultur/veranstaltungskalender/seite-2/suche-none"
+    },
+    {
+      "id": 181964073885807,
+      "title": "Faschingsball der FFW Kaudorf",
+      "place": "Bechhofen",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.markt-bechhofen.de/freizeit-gaeste/veranstaltungskalender/seite-1/suche-none"
+    },
+    {
+      "id": 37289581094368,
+      "title": "Fasching der Festdamen",
+      "place": "Herrieden",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.herrieden.de/leben-freizeit/veranstaltungen/veranstaltungskalender/seite-6/suche-none"
+    },
+    {
+      "id": 165102413630935,
+      "title": "Erwachsenen-Faschingsball Veranstaltungsort: Bürgersaal Veranstalter: Obst- und Gartenbauverein Weidenbach",
+      "place": "Weidenbach",
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "time": "20:00 Uhr",
+      "type": "Fest / Markt",
+      "note": "",
+      "sourceUrl": "https://www.weidenbach-triesdorf.de/aktuelles/veranstaltungen"
     }
   ]
 }
